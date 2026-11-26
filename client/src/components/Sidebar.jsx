@@ -5,6 +5,7 @@ import {
   Users, CheckSquare, FileQuestion, BarChart3, FileText, 
   Image as ImageIcon, LogOut 
 } from 'lucide-react';
+import RafoanCloudBadge from './RafoanCloudBadge.jsx';
 
 export default function Sidebar({ role, onLogout }) {
   const allLinks = [
@@ -61,6 +62,9 @@ export default function Sidebar({ role, onLogout }) {
 
       {/* Logout button */}
       <div className="p-4 border-t border-white/5">
+        <div className="flex justify-center mb-3">
+          <RafoanCloudBadge />
+        </div>
         <button 
           onClick={onLogout}
           className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-sm font-semibold text-red-400 hover:bg-red-500/10 hover:text-red-300 transition-all duration-200"
